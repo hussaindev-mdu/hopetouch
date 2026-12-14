@@ -1,0 +1,108 @@
+/* Self-hosted fonts */
+@font-face {
+  font-family: "Bricolage Grotesque";
+  font-style: normal;
+  font-weight: 600 800;
+  font-display: swap;
+  src: url("../assets/fonts/bricolage-grotesque-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Bricolage Grotesque";
+  font-style: normal;
+  font-weight: 600 800;
+  font-display: swap;
+  src: url("../assets/fonts/bricolage-grotesque-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Figtree";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("../assets/fonts/figtree-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Figtree";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("../assets/fonts/figtree-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/plex-arabic-400.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../assets/fonts/plex-arabic-500.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../assets/fonts/plex-arabic-700.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+
+:root {
+  /* Brand */
+  --green-950: #04331c;
+  --green-900: #075b32; /* Deep Green */
+  --green-700: #087a3d; /* Corporate Green */
+  --green-200: #cfe5d6;
+  --green-100: #e4f1e8;
+  --lime: #76d62c;
+  --lime-soft: #e9f7d9;
+  --white: #ffffff;
+  --paper: #f5f8f5; /* Light Background */
+  --ink: #17251d; /* Dark Text */
+  --ink-2: #44554b; /* Secondary text, 7:1 on white */
+  --line: #d9e3dc;
+  --charcoal: #1f2a24;
+
+  /* Type */
+  --font-display: "Bricolage Grotesque", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-body: "Figtree", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --fs-display: clamp(2.6rem, 1.5rem + 5vw, 5.5rem);
+  --fs-h1: clamp(2.3rem, 1.4rem + 3.8vw, 4.4rem);
+  --fs-h2: clamp(1.9rem, 1.3rem + 2.4vw, 3.4rem);
+  --fs-h3: clamp(1.25rem, 1.1rem + 0.7vw, 1.6rem);
+  --fs-lead: clamp(1.08rem, 1rem + 0.35vw, 1.3rem);
+  --fs-body: 1.0625rem;
+  --fs-small: 0.9rem;
+
+  /* Space */
+  --gutter: clamp(1rem, 0.5rem + 2.4vw, 2rem);
+  --container: 1240px;
+  --section-y: clamp(4.5rem, 3rem + 6vw, 8.5rem);
+
+  /* Shape + depth */
+  --radius-sm: 12px;
+  --radius: 22px;
+  --radius-lg: 40px;
+  --shadow-sm: 0 2px 6px rgb(7 91 50 / 8%), 0 1px 2px rgb(7 91 50 / 6%);
+  --shadow-md: 0 14px 32px -12px rgb(4 51 28 / 28%), 0 4px 10px -4px rgb(4 51 28 / 12%);
+  --shadow-lg: 0 34px 60px -26px rgb(4 51 28 / 45%), 0 10px 22px -12px rgb(4 51 28 / 18%);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --header-h: 76px;
+  --focus: var(--green-700);
+}
+
+html[lang="ar"] {
+  --font-display: "IBM Plex Sans Arabic", "Bricolage Grotesque", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans Arabic", "Figtree", system-ui, sans-serif;
+}
