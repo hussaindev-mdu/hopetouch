@@ -69,7 +69,7 @@ export function Hero() {
             {t.hero.operating}
           </p>
           <p className="hero__ops-route" aria-hidden="true">
-            <span>{t.hero.from}</span>
+            <span className="is-bd">{t.hero.from}</span>
             <RouteLine />
             <span>{t.hero.to}</span>
           </p>

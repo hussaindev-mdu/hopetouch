@@ -24,6 +24,7 @@ export function Header() {
   useScrollLock(open)
 
   return (
+    <>
     <header className={`site-header ${scrolled || open ? 'is-solid' : ''} ${open ? 'is-open' : ''}`}>
       <div className="container site-header__bar">
         <Logo size={50} onDark={open} />
@@ -47,7 +48,9 @@ export function Header() {
           </button>
         </div>
       </div>
-      <MobileMenu open={open} onClose={close} id={MENU_ID} />
     </header>
+    {/* Sibling of the header: backdrop-filter on the header would otherwise trap this fixed panel. */}
+    <MobileMenu open={open} onClose={close} id={MENU_ID} />
+    </>
   )
 }
